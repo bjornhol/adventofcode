@@ -59,4 +59,36 @@ export const samples = [
     input: ["L10", "L10", "L10", "L10", "L10", "L10"],
     expected: { password1: 1, password2: 1 },
   },
+  {
+    input: ["L150", "L50"],
+    expected: { password1: 1, password2: 2 },
+  },
+  {
+    input: ["L150", "R50"],
+    expected: { password1: 1, password2: 2 },
+  },
+  {
+    input: ["R150", "L50"],
+    expected: { password1: 1, password2: 2 },
+  },
+  {
+    input: ["R150", "R50"],
+    expected: { password1: 1, password2: 2 },
+  },
+  {
+    input: ["L50", "R50"],
+    expected: { password1: 1, password2: 1 },
+  },
+  {
+    input: ["L50", "L50"],
+    expected: { password1: 1, password2: 1 },
+  },
+  {
+    input: ["R50", "L50"],
+    expected: { password1: 1, password2: 1 },
+  },
+  {
+    input: ["R50", "R50"],
+    expected: { password1: 1, password2: 1 },
+  },
 ];
